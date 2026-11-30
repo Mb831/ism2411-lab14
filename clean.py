@@ -1,3 +1,17 @@
+# Reflection Questions
+
+# 1. Filling missing values is the hardest decision for me.
+# I would want to know why the values are missing before
+# deciding whether to fill them or remove the rows.
+
+# 2. My comments explain why I made each cleaning decision.
+# This helps someone else understand why certain data
+# was removed or changed.
+
+# 3. I was surprised that some quantities were 9999.
+# I also learned that negative revenue can represent
+# customer returns instead of mistakes.
+
 import pandas as pd
 
 # Exercise 1
